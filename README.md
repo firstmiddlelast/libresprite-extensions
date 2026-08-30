@@ -1,3 +1,5 @@
+
+
 # libresprite-extensions
 Scripts that generate or update an image (the current layer in a sprite) or the palette. For additional information about the LibreSprite API, go check the [Wiki](https://github.com/firstmiddlelast/libresprite-extensions/wiki). 
 
@@ -22,7 +24,7 @@ You can easily change these values in the script, around line 10-11 at the time 
 
 - `isometricGrid` draws an isometric grid. On an empty layer, draw the left-to-bottom diagonal edge of an isometric tile, then plot a point at the bottom right of the layer and use the script : the layer will be filled with an isometric grid. You can also draw the grid for a forward-facing vertical wall, by drawing a vertical line going towards the bottom, starting at the top left of your firstly drawn edge line, then using the script.
 
-- `mergeChanges` allows you to merge the changes made to an original image by 2 different people who were working on it at the same time. To use it, put the original image on the top left of an empty sprite sheet ; you put the image modified by, say, Alice, exactly one pixel below it (meaning you have to leave an empty line of one pixel) ; on the right of this one, you put the image modified by, say, Bob (leaving an empty column of one pixel). And the you run the script. The original image will be deleted, the only pixels left are those that are conflicting (modified by both Alice and Bob) ; and to the right of the original image, you'll see Alice and Bob's changes merged into the original image.
+- `mergeChanges` allows you to merge the changes made to an original image by 2 different people who were working on it at the same time. To use it, put the original image on the top left of an empty sprite sheet ; you put the image modified by, say, Alice, exactly one pixel below it (meaning you have to leave an empty line of one pixel) ; on the right of this one, you put the image modified by, say, Bob (leaving an empty column of one pixel). And then you run the script. The original image will be deleted, the only pixels left are those that are conflicting (modified by both Alice and Bob) ; and to the right of the original image, you'll see Alice and Bob's changes merged into the original image.
 
 - `monochrome` makes it.. monochrome. There is no dialog to pick the color, so you have to edit lines of code in the script (look for the string "EDIT") to select the hue you want.
 
@@ -46,4 +48,4 @@ When two colors are alike, it removes the first, or the last one in the palette,
   
 ## **Warnings**
 
-- The changes from scripts can not be undone with Edit/Undo : if you want to get back from a change you need to close and reopen your working file, so you probably should to save your file before using the scripts. Or you can select everything (Ctrl-A), and cut/paste (Ctrl-X Ctrl-V) the image on itself. This will trigger an undo step to which you can go back later. 
+- The changes from scripts can not be undone with Edit/Undo : if you want to get back from a change you need to close and reopen your working file, so you probably should to save your file before using the scripts. Or you can select everything (Ctrl-A), and cut/paste (Ctrl-X Ctrl-V) the image on itself. This will trigger an undo step to which you can go back later.
